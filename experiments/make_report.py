@@ -1,4 +1,4 @@
-"""把 experiments/records 下的 summary.json 渲染成 docs/reproduction/REPORT.md。
+r"""把 experiments/records 下的 summary.json 渲染成 docs/reproduction/REPORT.md。
 
 用法：.venv\Scripts\python.exe experiments\make_report.py [summary.json 路径]
 不传路径时取 experiments/records 下最新的 run。
@@ -20,6 +20,7 @@ NAMES = {
     "e4": "数据分析脚本可复现性",
     "e5": "IL 数据管道",
     "e6": "PPO 训练闭环",
+    "e7": "CPU 上 bfloat16 vs float32",
 }
 
 
@@ -88,7 +89,11 @@ def main() -> int:
         e = ex["e6"]
         m = e.get("metrics") or {}
         notes["e6"] = f"{fmt(m.get('time/iteration'))} s/迭代 vs 声称 5.30 s（{verdict(5.30, m.get('time/iteration'))}）"
-    for k in ["e1", "e2", "e3", "e4", "e5", "e6"]:
+    if "e7" in ex and ex["e7"].get("ok"):
+        e = ex["e7"]
+        m = e.get("metrics") or {}
+        notes["e7"] = f"bfloat16 单迭代 {fmt(m.get('time/iteration'))} s vs float32 {fmt((ex.get('e6', {}).get('metrics') or {}).get('time/iteration'))} s"
+    for k in ["e1", "e2", "e3", "e4", "e5", "e6", "e7"]:
         if k in ex:
             L.append(f"| {k} | {NAMES[k]} | {'✅' if ex[k].get('ok') else '❌'} | {notes.get(k, '—')} |")
     L.append("")
@@ -145,7 +150,22 @@ def main() -> int:
               f"| 引擎 tick/s | 17,436 | **{fmt(m.get('throughput/engine_ticks_per_second'), 0)}** |",
               f"| 更新耗时 | 2.20 s | {fmt(m.get('time/update'))} s |",
               f"| 采集耗时 | 0.79 s | {fmt(m.get('time/collection'))} s |", "",
+              f"> 单次运行：{', '.join(fmt(r['time_iteration']) + ' s' for r in e.get('repeats') or [])}（{e.get('note', '')}）",
               f"> 新 run：{', '.join(e.get('new_runs') or [])}", ""]
+
+    if "e7" in ex and ex["e7"].get("ok"):
+        e = ex["e7"]
+        m = e.get("metrics") or {}
+        e6m = (ex.get("e6") or {}).get("metrics") or {}
+        ratio = ""
+        if m.get("time/iteration") and e6m.get("time/iteration"):
+            ratio = f"{m['time/iteration'] / e6m['time/iteration']:.1f}×"
+        L += ["## e7 · CPU 上 bfloat16 vs float32", "",
+              "| 配置 | 单迭代耗时 | 吞吐（step/s） |", "|---|---|---|",
+              f"| float32（e6） | {fmt(e6m.get('time/iteration'))} s | {fmt(e6m.get('throughput/overall_steps_per_second'), 1)} |",
+              f"| bfloat16（e7） | **{fmt(m.get('time/iteration'))} s** | {fmt(m.get('throughput/overall_steps_per_second'), 1)} |",
+              "", f"> 同配置只改 net.autocast_dtype，bfloat16 比 float32 慢 **{ratio}**。",
+              "> 结论：CPU 上训练必须显式把 autocast 设为 float32。", ""]
 
     L += ["## 复现方法", "",
           "py -3.13 -m venv .venv",
