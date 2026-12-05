@@ -2,15 +2,15 @@
 
 > 更新：2026-12-05。里程碑以「可验收产物」定义，不以时间定义。
 
-## M0 · 调研与决策（进行中）
+## M0 · 调研与决策（✅ 完成 2026-12-05）
 
 **目标**：弄清当前 CR AI 自动对战的技术路线、可用工具与数据，形成可执行的技术选型。
 
 - [x] 克隆仓库、搭建目录骨架、确认本机工具链（Python 3.13 / git / RTX 5060 Laptop）
 - [x] 摸底主流项目：RoyaleGym 全家桶、FirstLight_CR / Zero、RoyaleFish、ClashAI、daybreak-cr、ClashGPT、claude-royale、py-clash-bot
 - [x] 本地实测：`royalesim` 安装 + 引擎吞吐基准（`scripts/bench_engine.py`）
-- [ ] 四份分主题调研报告（docs/research/01–04）
-- [ ] 总体调研报告（docs/00）+ 架构与路线图评审
+- [x] 四份分主题调研报告（docs/research/01–04）+ 本地实测（docs/research/05）
+- [x] 总体调研报告（docs/00）+ 架构（docs/ARCHITECTURE.md）+ 路线图（本文件）
 
 **验收**：`docs/00-总体调研报告.md` 能让一个没接触过 CR AI 的工程师在 30 分钟内知道「该用什么、怎么做、风险在哪」。
 

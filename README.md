@@ -12,9 +12,9 @@
 
 ## 当前阶段
 
-**M0 · 调研与立项**（进行中，2026-12）
+**M0 · 调研与立项**（✅ 已完成，2026-12）
 
-- 调研报告：[docs/00-总体调研报告.md](docs/00-总体调研报告.md)（编写中）
+- 调研报告：[docs/00-总体调研报告.md](docs/00-总体调研报告.md)
 - 分主题调研：[docs/research/](docs/research/README.md)
 - 路线图：[docs/ROADMAP.md](docs/ROADMAP.md)
 - 架构：[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
