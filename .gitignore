@@ -27,6 +27,8 @@ logs/
 configs/local*.yaml
 secrets/
 
+experiments/records/
+
 # ---- OS / 编辑器 ----
 .DS_Store
 Thumbs.db
