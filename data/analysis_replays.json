@@ -1,0 +1,765 @@
+{
+ "n_battles": 20000,
+ "battle_type": {
+  "pathOfLegend": 17169,
+  "trail": 1234,
+  "clanMate": 675,
+  "friendly": 475,
+  "tournament": 294,
+  "riverRacePvP": 77,
+  "PvP": 72,
+  "unknown": 4
+ },
+ "game_mode": {
+  "Ranked": 17169,
+  "1v1 Battle": 1154,
+  "Grand Challenge": 671,
+  "Ladder": 561,
+  "Normal Battle": 294,
+  "1v1": 77,
+  "Classic Challenge": 44,
+  "1v1 Showdown": 30
+ },
+ "duration_s": {
+  "0": 35.05,
+  "1": 79.55,
+  "5": 131.05,
+  "25": 184.55,
+  "50": 207.55,
+  "75": 276.55,
+  "95": 311.05,
+  "99": 312.05,
+  "100": 314.05,
+  "mean": 222.73,
+  "n": 20000
+ },
+ "dur_ge_120": 0.962,
+ "dur_ge_180": 0.862,
+ "dur_lt_60": 0.003,
+ "crowns_joint": {
+  "1-0": 9385,
+  "0-1": 4778,
+  "3-0": 1587,
+  "2-1": 1117,
+  "3-1": 739,
+  "1-2": 655,
+  "0-3": 626,
+  "2-0": 375,
+  "1-3": 364,
+  "0-2": 129,
+  "3-2": 109,
+  "2-3": 74
+ },
+ "result": {
+  "victory": 13312,
+  "defeat": 6626,
+  "draw": 62
+ },
+ "three_crown_share": 0.175,
+ "one_crown_win_share": 0.708,
+ "event_count": {
+  "0": 0.0,
+  "1": 14.0,
+  "5": 26.0,
+  "25": 49.0,
+  "50": 64.0,
+  "75": 99.0,
+  "95": 136.0,
+  "99": 152.0,
+  "100": 182.0,
+  "mean": 73.44,
+  "n": 20000
+ },
+ "plays_per_side": {
+  "team": {
+   "0": 0.0,
+   "1": 7.0,
+   "5": 14.0,
+   "25": 24.0,
+   "50": 33.0,
+   "75": 50.0,
+   "95": 75.0,
+   "99": 84.0,
+   "100": 105.0,
+   "mean": 37.97,
+   "n": 19996
+  },
+  "opp": {
+   "0": 0.0,
+   "1": 6.0,
+   "5": 12.0,
+   "25": 23.0,
+   "50": 31.0,
+   "75": 47.0,
+   "95": 70.0,
+   "99": 80.0,
+   "100": 97.0,
+   "mean": 35.49,
+   "n": 19996
+  }
+ },
+ "gap_s": {
+  "team": {
+   "1": 0.4,
+   "5": 0.9,
+   "10": 1.4,
+   "25": 2.1,
+   "50": 4.0,
+   "75": 7.1,
+   "90": 11.3,
+   "95": 14.45,
+   "99": 23.15,
+   "mean": 5.39,
+   "n": 739280
+  },
+  "opp": {
+   "1": 0.45,
+   "5": 1.0,
+   "10": 1.5,
+   "25": 2.3,
+   "50": 4.3,
+   "75": 7.6,
+   "90": 11.8,
+   "95": 15.2,
+   "99": 23.85,
+   "mean": 5.73,
+   "n": 689629
+  }
+ },
+ "gap_lt_1s_share": 0.057,
+ "phase_plays_total": {
+  "reg_0_120": [
+   272670,
+   256902
+  ],
+  "double_120_180": [
+   246246,
+   227837
+  ],
+  "ot_180+": [
+   240340,
+   224863
+  ]
+ },
+ "leak": {
+  "team": {
+   "0": 0.0,
+   "1": 0.0,
+   "5": 0.01,
+   "25": 0.92,
+   "50": 2.3,
+   "75": 4.74,
+   "95": 12.22,
+   "99": 23.7,
+   "100": 193.24,
+   "mean": 4.26,
+   "n": 20000
+  },
+  "opp": {
+   "0": 0.0,
+   "1": 0.0,
+   "5": 0.05,
+   "25": 1.22,
+   "50": 2.95,
+   "75": 6.09,
+   "95": 15.1,
+   "99": 26.78,
+   "100": 193.18,
+   "mean": 5.17,
+   "n": 20000
+  }
+ },
+ "hp_total": {
+  "team": {
+   "0": 0.0,
+   "1": 0.0,
+   "5": 0.0,
+   "25": 8162.75,
+   "50": 11230.0,
+   "75": 13835.0,
+   "95": 16440.2,
+   "99": 17294.0,
+   "100": 17444.0,
+   "mean": 10585.97,
+   "n": 20000
+  },
+  "opp": {
+   "0": 0.0,
+   "1": 0.0,
+   "5": 0.0,
+   "25": 6431.0,
+   "50": 9775.0,
+   "75": 12168.25,
+   "95": 15271.05,
+   "99": 16912.02,
+   "100": 17444.0,
+   "mean": 8838.05,
+   "n": 20000
+  }
+ },
+ "cycle_elixir": {
+  "0": 4.0,
+  "1": 6.0,
+  "5": 6.0,
+  "25": 8.0,
+  "50": 9.0,
+  "75": 11.0,
+  "95": 13.0,
+  "99": 15.0,
+  "100": 20.0,
+  "mean": 9.48,
+  "n": 20000
+ },
+ "avg_elixir_team": {
+  "0": 1.7,
+  "1": 2.4,
+  "5": 2.6,
+  "25": 3.0,
+  "50": 3.5,
+  "75": 3.9,
+  "95": 4.4,
+  "99": 4.6,
+  "100": 5.3,
+  "mean": 3.49,
+  "n": 20000
+ },
+ "avg_elixir_opp": {
+  "0": 2.0,
+  "1": 2.5,
+  "5": 2.6,
+  "25": 3.2,
+  "50": 3.8,
+  "75": 4.0,
+  "95": 4.5,
+  "99": 4.8,
+  "100": 6.0,
+  "mean": 3.63,
+  "n": 20000
+ },
+ "plays_per_min_by_minute": {
+  "0": [
+   136016,
+   128124
+  ],
+  "1": [
+   136654,
+   128778
+  ],
+  "2": [
+   246246,
+   227837
+  ],
+  "3": [
+   135065,
+   126975
+  ],
+  "4": [
+   105275,
+   97888
+  ]
+ },
+ "card_deck_usage_top30": [
+  [
+   "barbarian-barrel",
+   11480
+  ],
+  [
+   "skeletons",
+   10596
+  ],
+  [
+   "berserker",
+   10021
+  ],
+  [
+   "fireball",
+   9251
+  ],
+  [
+   "zap",
+   9009
+  ],
+  [
+   "the-log",
+   7879
+  ],
+  [
+   "elite-barbarians",
+   7745
+  ],
+  [
+   "electro-spirit",
+   6908
+  ],
+  [
+   "arrows",
+   6777
+  ],
+  [
+   "tornado",
+   6275
+  ],
+  [
+   "cannon",
+   5562
+  ],
+  [
+   "hog-rider",
+   4833
+  ],
+  [
+   "valkyrie",
+   4253
+  ],
+  [
+   "minions",
+   4091
+  ],
+  [
+   "ice-spirit",
+   3964
+  ],
+  [
+   "inferno-dragon",
+   3901
+  ],
+  [
+   "bomber",
+   3832
+  ],
+  [
+   "battle-ram",
+   3799
+  ],
+  [
+   "giant-snowball",
+   3790
+  ],
+  [
+   "lightning",
+   3734
+  ],
+  [
+   "heal-spirit",
+   3669
+  ],
+  [
+   "miner",
+   3610
+  ],
+  [
+   "royal-ghost",
+   3593
+  ],
+  [
+   "balloon",
+   3579
+  ],
+  [
+   "knight",
+   3553
+  ],
+  [
+   "baby-dragon",
+   3447
+  ],
+  [
+   "tesla",
+   3434
+  ],
+  [
+   "bowler",
+   3367
+  ],
+  [
+   "zappies",
+   3249
+  ],
+  [
+   "mother-witch",
+   3211
+  ]
+ ],
+ "card_plays_top30": [
+  [
+   "skeletons",
+   77345
+  ],
+  [
+   "berserker",
+   60582
+  ],
+  [
+   "barbarian-barrel",
+   52212
+  ],
+  [
+   "electro-spirit",
+   49994
+  ],
+  [
+   "the-log",
+   42165
+  ],
+  [
+   "zap",
+   30536
+  ],
+  [
+   "ice-spirit",
+   30299
+  ],
+  [
+   "cannon",
+   28314
+  ],
+  [
+   "hog-rider",
+   26691
+  ],
+  [
+   "elite-barbarians",
+   25916
+  ],
+  [
+   "fireball",
+   25052
+  ],
+  [
+   "knight",
+   20553
+  ],
+  [
+   "bomber",
+   20476
+  ],
+  [
+   "ice-golem",
+   20338
+  ],
+  [
+   "valkyrie",
+   20014
+  ],
+  [
+   "giant-snowball",
+   19508
+  ],
+  [
+   "royal-ghost",
+   18867
+  ],
+  [
+   "tesla",
+   17991
+  ],
+  [
+   "skeleton-barrel",
+   17937
+  ],
+  [
+   "minions",
+   17402
+  ],
+  [
+   "miner",
+   17305
+  ],
+  [
+   "heal-spirit",
+   17091
+  ],
+  [
+   "tornado",
+   17085
+  ],
+  [
+   "arrows",
+   16965
+  ],
+  [
+   "baby-dragon",
+   15418
+  ],
+  [
+   "musketeer",
+   15312
+  ],
+  [
+   "firecracker",
+   15206
+  ],
+  [
+   "battle-ram",
+   15120
+  ],
+  [
+   "goblin-barrel",
+   14161
+  ],
+  [
+   "mortar",
+   14109
+  ]
+ ],
+ "levels": {
+  "6": 3,
+  "7": 1,
+  "9": 8,
+  "10": 19,
+  "11": 34940,
+  "12": 154,
+  "13": 38,
+  "14": 455,
+  "15": 2966,
+  "16": 281416
+ },
+ "level16_share": 0.879,
+ "event_kinds": {
+  "play_card": 1397227,
+  "activate_ability": 71631
+ },
+ "distinct_decks": 7269,
+ "top_decks": [
+  [
+   "cannon-ev1/earthquake/electro-spirit/firecracker-ev1/hog-rider/mighty-miner/skeletons/the-log",
+   729
+  ],
+  [
+   "barbarian-barrel/berserker-hero/cannon-cart/fireball/minions/mortar-ev1/rascals/skeleton-barrel-ev1",
+   694
+  ],
+  [
+   "baby-dragon-ev1/balloon/barbarian-barrel/bowler/freeze/inferno-dragon-ev1/knight-hero/tornado",
+   483
+  ],
+  [
+   "barbarian-barrel/berserker-hero/electro-dragon-ev1/elite-barbarians-ev1/elixir-collector/golem/skeleton-dragons/tornado",
+   452
+  ],
+  [
+   "dark-prince/electro-wizard/elite-barbarians-ev1/giant-hero/heal-spirit/rage/sparky/zap-ev1",
+   397
+  ],
+  [
+   "barbarian-barrel/cannon-ev1/earthquake/electro-spirit/firecracker-ev1/hog-rider/mighty-miner/skeletons",
+   392
+  ],
+  [
+   "cannon/dart-goblin/goblin-barrel-ev1/ice-spirit/princess/skeleton-army-ev1/valkyrie-hero/wall-breakers",
+   310
+  ],
+  [
+   "archers-ev1/electro-spirit/fireball/knight-hero/skeletons/tesla-ev1/the-log/x-bow",
+   306
+  ],
+  [
+   "barbarian-barrel/battle-ram-ev1/elite-barbarians-ev1/giant-skeleton/mother-witch/vines/wizard-hero/zappies",
+   304
+  ],
+  [
+   "barbarian-barrel/cannon-cart/fireball/goblin-gang/goblinstein/ice-wizard/minion-horde-ev1/mortar-ev1",
+   301
+  ],
+  [
+   "giant/heal-spirit/mini-pekka-hero/sparky/tornado/vines/wizard-ev1/zap-ev1",
+   293
+  ],
+  [
+   "berserker-hero/bomber/cannon-ev1/fire-spirit/giant-snowball-ev1/goblin-drill/rocket/skeletons",
+   283
+  ],
+  [
+   "cannon-ev1/fireball/hog-rider/ice-golem/ice-spirit/musketeer-hero/skeletons-ev1/the-log",
+   272
+  ],
+  [
+   "barbarian-barrel/berserker-hero/electro-spirit/fireball/furnace/goblin-hut/royal-ghost-ev1/royal-hogs-ev1",
+   269
+  ],
+  [
+   "barbarian-barrel/battle-ram-ev1/giant-skeleton/mother-witch/royal-ghost-ev1/vines/wizard-hero/zappies",
+   262
+  ],
+  [
+   "barbarian-barrel-hero/electro-spirit/fireball/fisherman/hunter/royal-ghost-ev1/royal-giant-ev1/skeletons",
+   258
+  ],
+  [
+   "arrows/bandit/battle-ram-ev1/elite-barbarians-ev1/heal-spirit/mother-witch/valkyrie-hero/zappies",
+   240
+  ],
+  [
+   "electro-spirit/goblin-barrel/knight-hero/princess-ev1/rocket/skeletons/tesla-ev1/the-log",
+   238
+  ],
+  [
+   "archers-ev1/barbarian-barrel/bomb-tower/electro-spirit/goblinstein/lightning/royal-hogs-ev1/skeletons",
+   236
+  ],
+  [
+   "barbarian-barrel/cannon-cart/fireball/goblins-hero/minions/mortar-ev1/rascals/skeleton-barrel-ev1",
+   227
+  ]
+ ],
+ "deck_counter_total": 40000,
+ "top20_deck_share": 0.1736,
+ "decks_n_ge_100": 78,
+ "decks_n_ge_50": 151,
+ "decks_n_ge_20": 311,
+ "winrate_by_team_leak": {
+  "0-2": {
+   "n": 9103,
+   "win": [
+    0.708,
+    0.7173,
+    0.7265
+   ]
+  },
+  "2-5": {
+   "n": 6139,
+   "win": [
+    0.6846,
+    0.6962,
+    0.7076
+   ]
+  },
+  "5-10": {
+   "n": 3252,
+   "win": [
+    0.5811,
+    0.5981,
+    0.6148
+   ]
+  },
+  "10+": {
+   "n": 1506,
+   "win": [
+    0.3498,
+    0.3738,
+    0.3986
+   ]
+  }
+ },
+ "elixir_spent_per_min_team": {
+  "5": 7.56,
+  "25": 15.0,
+  "50": 21.78,
+  "75": 30.56,
+  "95": 50.07,
+  "mean": 24.6,
+  "n": 19996
+ },
+ "top_deck_winrates_n100": [
+  [
+   "cannon-ev1/earthquake/electro-spirit/firecracker-ev1/hog-rider/mighty-miner/skeletons/the-log",
+   729,
+   [
+    0.5759,
+    0.6118,
+    0.6465
+   ]
+  ],
+  [
+   "barbarian-barrel/berserker-hero/cannon-cart/fireball/minions/mortar-ev1/rascals/skeleton-barrel-ev1",
+   694,
+   [
+    0.4816,
+    0.5187,
+    0.5557
+   ]
+  ],
+  [
+   "baby-dragon-ev1/balloon/barbarian-barrel/bowler/freeze/inferno-dragon-ev1/knight-hero/tornado",
+   483,
+   [
+    0.5939,
+    0.6377,
+    0.6793
+   ]
+  ],
+  [
+   "barbarian-barrel/berserker-hero/electro-dragon-ev1/elite-barbarians-ev1/elixir-collector/golem/skeleton-dragons/tornado",
+   452,
+   [
+    0.4651,
+    0.5111,
+    0.5569
+   ]
+  ],
+  [
+   "dark-prince/electro-wizard/elite-barbarians-ev1/giant-hero/heal-spirit/rage/sparky/zap-ev1",
+   397,
+   [
+    0.4874,
+    0.5365,
+    0.585
+   ]
+  ],
+  [
+   "barbarian-barrel/cannon-ev1/earthquake/electro-spirit/firecracker-ev1/hog-rider/mighty-miner/skeletons",
+   392,
+   [
+    0.5399,
+    0.5893,
+    0.6369
+   ]
+  ],
+  [
+   "cannon/dart-goblin/goblin-barrel-ev1/ice-spirit/princess/skeleton-army-ev1/valkyrie-hero/wall-breakers",
+   310,
+   [
+    0.4256,
+    0.4806,
+    0.5362
+   ]
+  ],
+  [
+   "archers-ev1/electro-spirit/fireball/knight-hero/skeletons/tesla-ev1/the-log/x-bow",
+   306,
+   [
+    0.4282,
+    0.4837,
+    0.5395
+   ]
+  ],
+  [
+   "barbarian-barrel/battle-ram-ev1/elite-barbarians-ev1/giant-skeleton/mother-witch/vines/wizard-hero/zappies",
+   304,
+   [
+    0.4053,
+    0.4605,
+    0.5167
+   ]
+  ],
+  [
+   "barbarian-barrel/cannon-cart/fireball/goblin-gang/goblinstein/ice-wizard/minion-horde-ev1/mortar-ev1",
+   301,
+   [
+    0.6127,
+    0.6678,
+    0.7186
+   ]
+  ],
+  [
+   "giant/heal-spirit/mini-pekka-hero/sparky/tornado/vines/wizard-ev1/zap-ev1",
+   293,
+   [
+    0.5922,
+    0.6485,
+    0.7009
+   ]
+  ],
+  [
+   "berserker-hero/bomber/cannon-ev1/fire-spirit/giant-snowball-ev1/goblin-drill/rocket/skeletons",
+   283,
+   [
+    0.5142,
+    0.5724,
+    0.6287
+   ]
+  ]
+ ],
+ "decks_with_winrate_n100": 78,
+ "time_first_play_median": 146.1
+}

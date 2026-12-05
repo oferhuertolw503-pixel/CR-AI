@@ -1,0 +1,15 @@
+{
+ "attempted": 512,
+ "replayed_ok": 374,
+ "skip_reasons": {
+  "play refused by the engine": 71,
+  "card not in the catalogue": 62,
+  "card not in hand": 4,
+  "not an eight-card deck": 1
+ },
+ "crown_exact_share": 0.5561,
+ "winner_direction_share": 0.6658,
+ "duration_abs_err_p50": 32.35,
+ "duration_abs_err_n": 374,
+ "seconds": 127.0
+}

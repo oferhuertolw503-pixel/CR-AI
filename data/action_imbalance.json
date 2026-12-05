@@ -1,0 +1,103 @@
+{
+ "battles": 5000,
+ "plays": 365362,
+ "play_events_per_battle": 73.07,
+ "decisions_500ms_per_battle": 456.7,
+ "decisions_50ms_per_battle": 4568.2,
+ "noop_share_500ms": 0.84,
+ "noop_share_50ms": 0.984,
+ "distinct_cards_played": 122,
+ "distinct_cells_played": 571,
+ "distinct_card_cell_pairs": 32097,
+ "grid_cells_total": 576,
+ "card_entropy_bits": 6.33,
+ "card_entropy_max_bits": 6.93,
+ "cell_entropy_bits": 8.02,
+ "top1_card_share": 0.059,
+ "top10_card_share": 0.3118,
+ "top20_card_share": 0.4661,
+ "top1_cell_share": 0.0209,
+ "top10_cell_share": 0.1834,
+ "top50_cell_share": 0.4718,
+ "effective_actions_95pct": null,
+ "top5_cells": [
+  [
+   "14,14",
+   7630
+  ],
+  [
+   "14,17",
+   7539
+  ],
+  [
+   "3,14",
+   7331
+  ],
+  [
+   "3,17",
+   7104
+  ],
+  [
+   "9,31",
+   6920
+  ]
+ ],
+ "top10_cards": [
+  [
+   "skeletons",
+   21570
+  ],
+  [
+   "barbarian-barrel",
+   14609
+  ],
+  [
+   "berserker",
+   13416
+  ],
+  [
+   "electro-spirit",
+   13091
+  ],
+  [
+   "the-log",
+   11983
+  ],
+  [
+   "ice-spirit",
+   8910
+  ],
+  [
+   "hog-rider",
+   8674
+  ],
+  [
+   "cannon",
+   8638
+  ],
+  [
+   "zap",
+   6803
+  ],
+  [
+   "knight",
+   6240
+  ]
+ ],
+ "pairs_covering_50pct": 1707,
+ "pairs_covering_95pct": 18613,
+ "pair_entropy_bits": 13.16,
+ "n_per_arm": {
+  "0.5vs0.52": 9809,
+  "0.5vs0.55": 1568,
+  "0.5vs0.6": 391,
+  "0.5vs0.65": 173
+ },
+ "wilson_halfwidth": {
+  "50": 0.1336,
+  "100": 0.0962,
+  "400": 0.0488,
+  "1200": 0.0282,
+  "5000": 0.0139
+ }
+}

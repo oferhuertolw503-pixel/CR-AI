@@ -1,0 +1,60 @@
+{
+ "n": 20000,
+ "mapping_entries": 119,
+ "distinct_dataset_card_keys": 122,
+ "unmapped_distinct_keys": 3,
+ "unmapped_top20": [
+  [
+   "void",
+   2272
+  ],
+  [
+   "rune-giant",
+   923
+  ],
+  [
+   "spirit-empress",
+   616
+  ]
+ ],
+ "match_unknown_or_bad_card": 3438,
+ "match_deal_order_fail": 0,
+ "match_replayable_full": 16562,
+ "replayable_share": 0.8281,
+ "play_not_in_deck_count": 3387,
+ "duration_top5": [
+  [
+   184.55,
+   4593
+  ],
+  [
+   311.05,
+   562
+  ],
+  [
+   310.55,
+   561
+  ],
+  [
+   310.05,
+   495
+  ],
+  [
+   311.55,
+   413
+  ]
+ ],
+ "delta_last_event_vs_duration": {
+  "median": 7.75,
+  "p10": 5.75,
+  "p90": 13.6,
+  "share_gt_3s": 1.0,
+  "share_lt_0": 0.0
+ },
+ "duration_184_55_share": 0.2296,
+ "elixir_spend_mean": 111.2,
+ "elixir_income_mean": 133.92,
+ "elixir_util_median": 0.846,
+ "explosive_check_play_events": 1397227,
+ "ability_events": 71631
+}

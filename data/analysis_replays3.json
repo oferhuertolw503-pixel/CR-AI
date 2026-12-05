@@ -1,0 +1,289 @@
+{
+ "phase_rate": {
+  "0": {
+   "alive": 20000,
+   "plays": 118057,
+   "per_battle_per_min": 11.806
+  },
+  "30": {
+   "alive": 20000,
+   "plays": 146083,
+   "per_battle_per_min": 14.608
+  },
+  "60": {
+   "alive": 19942,
+   "plays": 130141,
+   "per_battle_per_min": 13.052
+  },
+  "90": {
+   "alive": 19686,
+   "plays": 135291,
+   "per_battle_per_min": 13.745
+  },
+  "120": {
+   "alive": 19245,
+   "plays": 239045,
+   "per_battle_per_min": 24.842
+  },
+  "150": {
+   "alive": 18530,
+   "plays": 235038,
+   "per_battle_per_min": 25.368
+  },
+  "180": {
+   "alive": 17235,
+   "plays": 148215,
+   "per_battle_per_min": 17.199
+  },
+  "210": {
+   "alive": 9788,
+   "plays": 113825,
+   "per_battle_per_min": 23.258
+  },
+  "240": {
+   "alive": 7364,
+   "plays": 120080,
+   "per_battle_per_min": 32.613
+  },
+  "270": {
+   "alive": 5427,
+   "plays": 83083,
+   "per_battle_per_min": 30.618
+  },
+  "300": {
+   "alive": 3433,
+   "plays": 0,
+   "per_battle_per_min": 0.0
+  }
+ },
+ "multiplier_vs_first30s": {
+  "0": 1.0,
+  "30": 1.24,
+  "60": 1.11,
+  "90": 1.16,
+  "120": 2.1,
+  "150": 2.15,
+  "180": 1.46,
+  "210": 1.97,
+  "240": 2.76,
+  "270": 2.59,
+  "300": 0.0
+ },
+ "exact_duration_top": [
+  [
+   184.55,
+   4593
+  ],
+  [
+   311.05,
+   562
+  ],
+  [
+   310.55,
+   561
+  ],
+  [
+   310.05,
+   495
+  ],
+  [
+   311.55,
+   413
+  ],
+  [
+   309.55,
+   290
+  ],
+  [
+   312.05,
+   249
+  ],
+  [
+   309.05,
+   143
+  ]
+ ],
+ "durs_near": {
+  "180+-1": 131,
+  "300+-1": 152,
+  "max": 314.05
+ },
+ "engine_card_coverage_plays": 0.683,
+ "missing_cards_top25": [
+  [
+   "barbarian-barrel",
+   52212
+  ],
+  [
+   "the-log",
+   42165
+  ],
+  [
+   "ice-spirit",
+   30299
+  ],
+  [
+   "elite-barbarians",
+   25916
+  ],
+  [
+   "ice-golem",
+   20338
+  ],
+  [
+   "giant-snowball",
+   19508
+  ],
+  [
+   "royal-ghost",
+   18867
+  ],
+  [
+   "skeleton-barrel",
+   17937
+  ],
+  [
+   "heal-spirit",
+   17091
+  ],
+  [
+   "furnace",
+   14085
+  ],
+  [
+   "fire-spirit",
+   13485
+  ],
+  [
+   "dart-goblin",
+   13230
+  ],
+  [
+   "zappies",
+   12449
+  ],
+  [
+   "bandit",
+   11577
+  ],
+  [
+   "archers",
+   11199
+  ],
+  [
+   "cannon-cart",
+   10708
+  ],
+  [
+   "mother-witch",
+   10079
+  ],
+  [
+   "lumberjack",
+   7741
+  ],
+  [
+   "guards",
+   6861
+  ],
+  [
+   "night-witch",
+   6711
+  ],
+  [
+   "sparky",
+   6629
+  ],
+  [
+   "void",
+   5938
+  ],
+  [
+   "executioner",
+   5678
+  ],
+  [
+   "magic-archer",
+   4588
+  ],
+  [
+   "rune-giant",
+   3600
+  ]
+ ],
+ "missing_card_play_share_top": {
+  "barbarian-barrel": 0.0355,
+  "the-log": 0.0287,
+  "ice-spirit": 0.0206,
+  "elite-barbarians": 0.0176,
+  "ice-golem": 0.0138,
+  "giant-snowball": 0.0133,
+  "royal-ghost": 0.0128,
+  "skeleton-barrel": 0.0122,
+  "heal-spirit": 0.0116,
+  "furnace": 0.0096
+ },
+ "engine_card_coverage_decks": 0.7376,
+ "deck_missing_top15": [
+  [
+   "barbarian-barrel",
+   11480
+  ],
+  [
+   "the-log",
+   7879
+  ],
+  [
+   "elite-barbarians",
+   7745
+  ],
+  [
+   "ice-spirit",
+   3964
+  ],
+  [
+   "giant-snowball",
+   3790
+  ],
+  [
+   "heal-spirit",
+   3669
+  ],
+  [
+   "royal-ghost",
+   3593
+  ],
+  [
+   "zappies",
+   3249
+  ],
+  [
+   "mother-witch",
+   3211
+  ],
+  [
+   "skeleton-barrel",
+   3202
+  ],
+  [
+   "ice-golem",
+   3189
+  ],
+  [
+   "furnace",
+   2592
+  ],
+  [
+   "cannon-cart",
+   2535
+  ],
+  [
+   "bandit",
+   2505
+  ],
+  [
+   "sparky",
+   2484
+  ]
+ ]
+}
