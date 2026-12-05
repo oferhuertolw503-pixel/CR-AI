@@ -14,6 +14,17 @@
 
 **验收**：`docs/00-总体调研报告.md` 能让一个没接触过 CR AI 的工程师在 30 分钟内知道「该用什么、怎么做、风险在哪」。
 
+## M0.5 · 深度调研（✅ 完成 2026-12-05）
+
+- [x] 训练栈源码级剖析（RoyaleGym / RoyaleLearn / ClashRoyaleEnv / FirstLight）
+- [x] 感知与决策技术细节（KataCR / ClashGPT / clash-jev / claude-royale / 2026 VLM agent）
+- [x] 数据集实分析（IL_Replay 2 万场抽样、动作不平衡、sim2real gap 量化）
+- [x] 真机注入与内存读取技术解剖
+- [x] 跨领域可迁移技术（AlphaStar / CFR / PSRO / MuZero）
+- [x] 社区生态与需求缺口
+- [x] 本机实验：引擎 / 搜索预算 / IL 管道 / PPO 闭环
+- [x] 产出：[01 技术路线对比](01-技术路线对比.md) + [02 创新点地图](02-创新点地图.md)
+
 ## M1 · 数据管道与分析基线
 
 **目标**：把 IL_Replay 变成可查询的本地数据集，产出第一份对局分析报告。
