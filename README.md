@@ -14,8 +14,10 @@
 
 **M0 · 调研与立项**（✅ 已完成，2026-12）
 
-- 调研报告：[docs/00-总体调研报告.md](docs/00-总体调研报告.md)
-- 分主题调研：[docs/research/](docs/research/README.md)
+- 总体调研报告：[docs/00-总体调研报告.md](docs/00-总体调研报告.md)
+- 技术路线深度对比：[docs/01-技术路线对比.md](docs/01-技术路线对比.md)
+- 创新点地图：[docs/02-创新点地图.md](docs/02-创新点地图.md)
+- 分主题调研（11 篇）：[docs/research/](docs/research/README.md)
 - 路线图：[docs/ROADMAP.md](docs/ROADMAP.md)
 - 架构：[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
