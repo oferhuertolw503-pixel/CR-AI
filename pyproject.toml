@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Clash Royale AI: offline battle simulation, policy training and match analysis"
 readme = "README.md"
 requires-python = ">=3.10"
-license = { text = "MIT" }
+license = "MIT"
 dependencies = []
 
 [project.optional-dependencies]
