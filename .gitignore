@@ -1,0 +1,35 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# ---- 数据与产物（体积大，不入库；结构由 data/README.md 与 schema 描述）----
+data/raw/
+data/interim/
+data/processed/
+data/replays/
+artifacts/
+runs/
+checkpoints/
+logs/
+*.log
+.tmp/
+
+# ---- 本地配置与密钥 ----
+.env
+.env.*
+configs/local*.yaml
+secrets/
+
+# ---- OS / 编辑器 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
