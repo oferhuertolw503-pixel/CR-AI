@@ -28,7 +28,9 @@ Python 3.12 是官方推荐版本；本机在 3.13.14 上验证通过。注意 p
 
 ## 数据准备（e4）
 
-e4 需要 IL_Replay 的 replays 分片：
+    .venv\Scripts\python.exe experiments\prepare_data.py
+
+e4 需要 IL_Replay 的 replays 分片（脚本会从 Hugging Face 下载并跳过已存在的文件）：
 
     data/raw/replays_part-000000.parquet
     data/raw/il/replays_part-000001..3.parquet
