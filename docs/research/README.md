@@ -21,6 +21,15 @@
 - [01-技术路线对比](../01-技术路线对比.md) —— 五条路线的深度对比与成本
 - [02-创新点地图](../02-创新点地图.md) —— 16 个候选创新点与三个工作包
 
+## 实验复现
+
+本机实验（05 / 08 / 12）可用 [experiments/](../experiments/README.md) 一键重跑，结果见 [docs/reproduction/REPORT.md](../reproduction/REPORT.md)：
+
+```powershell
+..venvScriptspython.exe experimentsun_all.py
+..venvScriptspython.exe experimentsmake_report.py
+```
+
 ## 调研口径
 
 - 时间基准：2026-12-05。star 数与最近提交时间随抓取日变化。
