@@ -20,6 +20,7 @@
 - 分主题调研（12 篇）：[docs/research/](docs/research/README.md)
 - 实验复现报告：[docs/reproduction/REPORT.md](docs/reproduction/REPORT.md)（`experiments/run_all.py` 一键重跑）
 - 外部项目复现：[docs/reproduction/EXTERNAL_PROJECTS.md](docs/reproduction/EXTERNAL_PROJECTS.md)（11 个项目：1 个完整跑通、2 个离线可验证、6 个部分验证、2 个阻塞）
+- Mac 环境搭建：[docs/SETUP-macos.md](docs/SETUP-macos.md)（一条命令：bash scripts/mac_bootstrap.sh）
 - 路线图：[docs/ROADMAP.md](docs/ROADMAP.md)
 - 架构：[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
