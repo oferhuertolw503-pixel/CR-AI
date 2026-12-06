@@ -6,7 +6,7 @@
 
 ## 0. 一句话结论
 
-**11 个项目里没有一个能在本机端到端跑起来**——它们要么需要 Android 模拟器 + 游戏客户端（FirstLight、py-clash-bot、BuildABot、ClashGPT、KataCR），要么仓库不含训练产物（ClashAI 的 checkpoint、FirstLight 的源码残片），要么依赖 2024 年的旧 CUDA 栈（KataCR）。**但每个项目都有可离线验证的部分**，其中 3 个项目的产出可以直接用于后续分析：**RoyaleFish 的 12.67M 策略权重可以在 CPU 上加载并在 RoyaleSim 里跑**、**py-clash-bot 的 168 个离线单测全过**、**BuildABot 的 ONNX 单位识别模型可在 CPU 上推理**。
+11 个项目里，**只有 ClashRoyaleAi 的核心引擎在本机完整跑通了（构建 + 737 个测试 + 官方 bench，WSL 零改代码）**；其余 10 个要么需要 Android 模拟器 + 游戏客户端（FirstLight、py-clash-bot、BuildABot、ClashGPT、KataCR），要么仓库不含训练产物（ClashAI 的 checkpoint、FirstLight 的源码残片），要么依赖 2024 年的旧 CUDA 栈（KataCR）。**但每个项目都有可离线验证的部分**，其中 4 项产出可以直接用于后续分析：**ClashRoyaleEnv 的 3.45 ms/局引擎与 2.19 µs 快照**、**RoyaleFish 的 12.67M 策略权重（CPU 可加载、可在 RoyaleSim 里跑）**、**py-clash-bot 的 168 个离线单测**、**BuildABot 的 ONNX 单位识别模型**。
 
 ## 1. 总表
 
@@ -14,7 +14,7 @@
 |---|---|---|---|---|
 | [ClashAI](https://github.com/vegetableleaf/ClashAI) | 离线训练 | ⚠️ 部分 | 独立 venv 装好；引擎 reset / 12 次合法出牌 / obs 编码全通 | 缺 checkpoint 与 ghost pool（作者未发布） |
 | [RoyaleFish](https://github.com/fabiospalla9-tech/RoyaleFish) | 离线训练 | ⚠️ 部分 | 12.669M 权重**真实在仓库**，CPU 前向成功；纯 RoyaleSim 自对战跑完 1827 tick | 完整联赛评测需 V4 native_runner + CUDA |
-| [ClashRoyaleAi](https://github.com/itzik123/ClashRoyaleAi) | C++ 引擎 | ⏳ 构建中 | 源码核实 10 tick/s、13,977 维观测；WSL 构建在攻 | 无 MSVC；WSL 拉 pybind11 失败 |
+| [ClashRoyaleAi](https://github.com/itzik123/ClashRoyaleAi) | C++ 引擎 | ✅ **跑通** | WSL 零改代码构建成功；737 测试全过；bench **3.45 ms/局、snapshot 2.19 µs** | 无（只需本地 pybind11/Catch2） |
 | [FirstLight_CR](https://github.com/Jaasssoooonnnnn/FirstLight_CR) | 真引擎 | ❌ 阻塞 | 仅拿到 README + checkpoints 残片，源码未克隆成功 | 需 Null's Royale APK + MuMu + JDK/NDK/SDK |
 | [FirstLight-Zero](https://github.com/Jaasssoooonnnnn/FirstLight-Zero) | 真引擎 | ❌ 阻塞 | 同上 | 同上 |
 | [daybreak-cr](https://github.com/jason-xii/daybreak-cr) | 真引擎 | ⚠️ 部分 | 克隆 + numpy/torch 安装成功 | tests 依赖 POSIX resource/fcntl，Windows 不可跑 |
@@ -34,7 +34,7 @@
 
 ### 2.2 需要原生工具链组
 
-**ClashRoyaleAi**：设计上最诱人（C++17 header-only、10 tick/s、整局约 10 ms、surface snapshot 6.9 µs、13,977 维观测、1-ply 搜索把对内置启发式胜率从 0.625 提到 0.944）。本机 Windows 缺 MSVC/SDK/CMake，只能走 WSL2；WSL 里 g++/cmake 齐备，但 CMake 的 pybind11 FetchContent 需要访问 GitHub（本机到 GitHub 443 不稳定）。→ 正在用「本地 pybind11 + 断网 FetchContent」的方式攻坚，见 ext-clashroyaleenv.md。
+**ClashRoyaleAi**：**本机唯一完整跑通的项目**。Windows 无 MSVC/SDK，改走 WSL2；GitHub 443 在 WSL 不通，于是从 Windows 侧下载 pybind11 v2.11.1 / Catch2 v3.7.1 源码 tarball，用 CMake 的 -DFETCHCONTENT_SOURCE_DIR_* 指向本地目录——**CMakeLists 一行未改**。结果：configure 2.7 s、编译 158/158 target 49 s、**737 个测试 736 passed + 1 个已知 [!shouldfail]**、Python 扩展可 import（132 张卡）。官方 bench（20 seeds × 7 reps，未改动）：**fast 1.84 µs/tick = 3.45 ms 一整局**、full 2.20 µs/tick = 4.12 ms、**snapshot 2.19 µs（Python 口径）/ 0.9–1.1 µs（C++ 口径）**；对照它宣称的「约 10 ms/局」「6.9 µs 快照」，本机快 2.6–3.2 倍。→ 价值：**这是搜索/规划路线现成的高性能实验台**（详见 ext-clashroyaleenv.md）。
 
 **FirstLight 系**：需要用户自备 Null's Royale APK + MuMu Player（Android 12/root/ARM64）+ JDK17/NDK/SDK 才能构建 probe；仓库不含游戏二进制。本轮连源码都没克隆全（TLS 失败）。→ **本机零可跑路径**，只能作为「保真度上限」的阅读对象。
 
@@ -54,6 +54,7 @@
 
 | 资产 | 来源 | 用途 |
 |---|---|---|
+| **3.45 ms/局 的 C++ 引擎 + 2.19 µs 快照** | ClashRoyaleAi（WSL 已构建） | 大规模自对战、determinized MCTS、反事实复盘 |
 | **12.67M 卡组专家策略权重** | RoyaleFish models/ | baseline 对手、蒸馏教师、风格对比 |
 | ClashAI 的 obs 契约 / 奖励 / ghost pool | ClashAI pipeline/ | 设计参考 |
 | 49 维动作掩码实现 | ClashGPT actions.py | 对照实现 |
@@ -75,7 +76,7 @@
 ## 5. 对后续分析的建议
 
 1. **优先用 RoyaleFish 权重做 baseline**：能在 CPU + RoyaleSim 里跑，说明它可以直接进我们的评测协议（镜像对局 + Wilson 区间），比从零训练一个专家便宜得多。
-2. **ClashRoyaleAi 若能构建成功**，它的 snapshot + 1-ply 搜索就是「搜索路线」的现成实验台，比自研快得多。
+2. **ClashRoyaleAi 已构建成功**，它的 snapshot（2.19 µs）+ 1-ply 搜索就是「搜索路线」的现成实验台：单个 0.5 s 决策预算可容纳数十万次快照/数万次短 rollout，比 royalesim 的 Python 快照（2.4 ms）快三个数量级。
 3. **视觉组只在需要「从录像/截图造数据」时再投入**：KataCR 的生成式数据集脚本可能可以单独复用（不依赖它的训练栈）。
 4. **不要试图复现 FirstLight 系**：依赖 APK + 私有服 + 8 GPU，投入产出比最低，读它的设计文档即可。
 

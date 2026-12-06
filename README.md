@@ -19,7 +19,7 @@
 - 创新点地图：[docs/02-创新点地图.md](docs/02-创新点地图.md)
 - 分主题调研（12 篇）：[docs/research/](docs/research/README.md)
 - 实验复现报告：[docs/reproduction/REPORT.md](docs/reproduction/REPORT.md)（`experiments/run_all.py` 一键重跑）
-- 外部项目复现：[docs/reproduction/EXTERNAL_PROJECTS.md](docs/reproduction/EXTERNAL_PROJECTS.md)（11 个项目：2 个离线可验证、7 个部分验证、2 个阻塞）
+- 外部项目复现：[docs/reproduction/EXTERNAL_PROJECTS.md](docs/reproduction/EXTERNAL_PROJECTS.md)（11 个项目：1 个完整跑通、2 个离线可验证、6 个部分验证、2 个阻塞）
 - 路线图：[docs/ROADMAP.md](docs/ROADMAP.md)
 - 架构：[docs/ARCHITECTURE.md](docs/ARCHITECTURE.md)
 
